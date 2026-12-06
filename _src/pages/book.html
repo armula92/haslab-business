@@ -1,0 +1,65 @@
+<!-- {"title": "책 『디자인으로 행복할 수 있을까?』", "nav": "library", "desc": "행복을 존엄, 안전, 관계, 통제감의 조건으로 다시 정의하고, 공간이 사람을 바꾸는 원리와 실증, 레시피, 툴킷을 한 권에 담은 책의 구성과 장별 요지."} -->
+<header class="bookhead">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Book · Happy by Design</p>
+      <h1 class="h-sec">디자인으로<br>행복할 수 있을까?</h1>
+      <p class="lead" id="intro0"></p>
+      <p class="by">권영재 · H.A.S. Design Lab</p>
+    </div>
+  </div>
+  <div class="cover-face" aria-hidden="true">
+    <div class="cover"><p class="c-k">Happy by Design</p><p class="c-t">디자인으로<br>행복할 수<br>있을까?</p><p class="c-a">권영재<br>H.A.S. Design Lab</p></div>
+  </div>
+</header>
+<nav class="subnav" aria-label="쪽 안 메뉴"><div class="wrap">
+  <a href="#doors">네 개의 문</a><a href="#contents">차례와 장별 요지</a><a href="#reading">더 읽을거리</a>
+</div></nav>
+
+<section id="doors">
+  <div class="wrap">
+    <p class="eyebrow rv">How to Use</p>
+    <h2 class="h-sec rv">이 책의 쓰임</h2>
+    <p class="lead rv" id="intro1" style="margin-bottom:72px"></p>
+    <div class="cols4" id="doorList"></div>
+    <p class="statement rv" id="before" style="margin-top:110px;max-width:920px"></p>
+  </div>
+</section>
+
+<section id="contents" class="alt">
+  <div class="wrap">
+    <p class="eyebrow rv">Contents</p>
+    <h2 class="h-sec rv">차례와 장별 요지</h2>
+    <p class="lead rv" style="margin-bottom:64px">스무 개의 장을 일곱 부로 묶었습니다. 장을 펼치면 그 장의 요지, 절 제목, 생각할 질문, 함께 볼 레시피가 보입니다. 원고 전문은 출간본으로 펴냅니다.</p>
+    <div id="toc"></div>
+  </div>
+</section>
+
+<section id="reading">
+  <div class="wrap">
+    <p class="eyebrow rv">Further Reading</p>
+    <h2 class="h-sec rv" style="margin-bottom:56px">더 읽을거리</h2>
+    <div class="cols3" id="readList"></div>
+  </div>
+</section>
+
+<script>
+(async()=>{
+  const e=HAS_esc,[b,l]=await Promise.all([HAS_json('data/book.json'),HAS_json('data/library.json')]),F=id=>document.getElementById(id);
+  F('intro0').textContent=b.intro[0]; F('intro1').textContent=b.intro[1]; F('before').textContent=b.before;
+  const doorLink={'이론':['about.html#conditions','행복의 네 조건'],'실증과 사례':['evidence.html','연구와 사례'],'레시피':['recipes.html','레시피 30선'],'툴킷':['toolkit.html','툴킷 쓰기']};
+  F('doorList').innerHTML=b.doors.map(d=>{const [n,p]=d.name.split(' / ');const k=Object.keys(doorLink).find(x=>n.startsWith(x));return `<div class="col rv"><p class="en">${e(p||'')}</p><h3>${e(n)}</h3><p>${e(d.text)}</p>${k?`<p style="margin-top:14px"><a class="link" href="${doorLink[k][0]}">${doorLink[k][1]}</a></p>`:''}</div>`}).join('');
+  const site={15:['evidence.html#studies','연구 12편 보기'],16:['evidence.html#policy','정책과 프로젝트 보기'],17:['cases.html','사례 60선 찾아보기'],18:['toolkit.html#check','경험 점검 해 보기'],19:['toolkit.html#palette','팔레트 만들기'],20:['app/','앱 샘플 열기']};
+  const chap=c=>`<details class="rv"><summary><span class="no">제${c.no}장</span><span class="t">${e(c.title)}<small>${e(c.subtitle)}</small></span></summary>
+    <div class="ch-body"><div><p>${e(c.lead)}</p><p class="kw">${c.keywords.map(e).join(' · ')}</p>${site[c.no]?`<p style="margin-top:16px"><a class="link" href="${site[c.no][0]}">${site[c.no][1]}</a></p>`:''}</div>
+    <div>${c.sections.length?`<p class="lb">이 장의 절</p><ul class="dots">${c.sections.map(s=>`<li>${e(s)}</li>`).join('')}</ul>`:''}
+    ${c.q?`<p class="lb">생각할 질문</p><p class="q-t">${e(c.q)}</p><p>${e(c.note)}</p>`:''}
+    ${c.recipes.length?`<p class="lb">함께 볼 레시피</p><p>${c.recipes.map(n=>`<a class="link" href="recipes.html#r${n}">레시피 ${n}</a>`).join(', ')}</p>`:''}</div></div></details>`;
+  const extra={1:'<p class="fm">프롤로그 · 마음은 의지로만 버티지 않는다</p>',7:'<p class="fm">에필로그 · 공간은 친절할수록 강하다</p><p class="fm">부록 · 공간디자인 체크리스트, 현장 기록지, 더 읽을거리</p>'};
+  F('toc').innerHTML=b.parts.map(p=>{const cs=b.chapters.filter(c=>c.part===p.no);return `<div class="toc-part">
+    <div class="rv"><p class="pn">제${p.no}부 · ${e(p.en)}</p><h3>${e(p.title)}</h3></div>
+    <div class="faq toc-ch">${p.no===1?extra[1]:''}${cs.map(chap).join('')}${p.no===6?'<p class="fm rv">마음, 몸, 머리, 기분, 움직임, 연결의 여섯 갈래로 나눈 공간 변화 30가지. <a class="link" href="recipes.html">레시피 30선</a></p>':''}${p.no===7?extra[7]:''}</div></div>`}).join('');
+  F('readList').innerHTML=l.reading.map(r=>`<div class="col rv"><h3>${e(r.name)}</h3><ul>${r.items.map(i=>`<li>${e(i)}</li>`).join('')}</ul></div>`).join('');
+  HAS_reveal(document);
+})();
+</script>

@@ -93,14 +93,32 @@
   function openNote(it){curKind=it.kind;curNote=it.id;drawNote(it.data);location.hash='#notes'}
   drawNote();
 
+  /* ---------- 공간디자인 체크리스트(책 부록) ---------- */
+  const LIB=await HAS_json('data/library.json'), LV=[['y','예'],['p','일부'],['n','아니오']];
+  let curList=null;
+  $('l-form').innerHTML=LIB.checklist.map((g,gi)=>`<div class="q-group"><h3>${e(g.name)}</h3><ul class="qs">${g.items.map((q,qi)=>`<li class="q"><span class="t">${e(q)}</span>
+    <span class="seg" role="radiogroup" aria-label="${e(q)}">${LV.map(([v,l])=>`<label><input type="radio" name="l${gi}-${qi}" value="${v}"><span>${l}</span></label>`).join('')}</span></li>`).join('')}</ul></div>`).join('');
+  const listAns=()=>Object.fromEntries([...new FormData($('l-form'))]);
+  function listResult(){const a=listAns();if(!Object.keys(a).length){flash('먼저 몇 문항에 답해 주세요');return}
+    const rows=LIB.checklist.map((g,gi)=>{const c={y:0,p:0,n:0},todo=[];g.items.forEach((q,qi)=>{const v=a[`l${gi}-${qi}`];if(v){c[v]++;if(v!=='y')todo.push([v,q])}});return{g,c,todo}});
+    $('l-result').innerHTML=`<h3 class="h-sub">먼저 살필 조건</h3><p class="lead" style="margin:10px 0 48px">점수를 합하지 않고, 「아니오」와 「일부」로 답한 조건을 영역별로 모았습니다.</p>
+      <div class="cols3">${rows.map(r=>`<div class="col"><h3>${e(r.g.name)}</h3><p>예 ${r.c.y} · 일부 ${r.c.p} · 아니오 ${r.c.n}</p>${r.todo.length?`<ul>${r.todo.map(([v,q])=>`<li>${v==='n'?'<b>아니오</b>':'일부'} · ${e(q)}</li>`).join('')}</ul>`:'<p class="note" style="margin-top:8px">살필 조건이 없거나 아직 답하지 않았습니다.</p>'}</div>`).join('')}</div>
+      <p style="margin-top:40px"><a class="link" href="#palette">이 조건으로 디자인 팔레트 만들기 ›</a></p>`;
+    $('l-result').hidden=false}
+  $('l-run').onclick=listResult;
+  $('l-save').onclick=()=>{curList=curList||uid();put({id:curList,kind:'list',title:$('l-space').value||'이름 없는 공간',date:$('l-date').value||today(),data:{a:listAns(),space:$('l-space').value,who:$('l-who').value,date:$('l-date').value}})};
+  $('l-reset').onclick=()=>{$('l-form').reset();['l-space','l-date','l-who'].forEach(i=>$(i).value='');$('l-result').hidden=true;curList=null};
+  function openList(it){$('l-form').reset();Object.entries(it.data.a||{}).forEach(([k,v])=>{const el=$('l-form').querySelector(`input[name="${k}"][value="${v}"]`);if(el)el.checked=true});
+    $('l-space').value=it.data.space||'';$('l-who').value=it.data.who||'';$('l-date').value=it.data.date||'';curList=it.id;listResult();location.hash='#checklist'}
+
   /* ---------- 저장한 기록 ---------- */
-  const KIND={check:'공간 경험 점검',palette:'디자인 팔레트',field:'현장 메모',plan:'작은 실험 계획서',ba:'전후 기록'};
+  const KIND={check:'공간 경험 점검',palette:'디자인 팔레트',field:'현장 메모',plan:'작은 실험 계획서',ba:'전후 기록',list:'공간디자인 체크리스트'};
   function listSaved(){const s=load();
     $('s-list').innerHTML=s.items.length?s.items.map(it=>`<li><span class="d">${e(it.date)}</span><span><b>${e(it.title)}</b><span>${e(KIND[it.kind]||'')}</span></span>
       <span class="acts"><button type="button" data-open="${it.id}">열기</button><button type="button" data-del="${it.id}">지우기</button></span></li>`).join('')
       :'<li><span></span><p class="note">아직 저장한 기록이 없습니다.</p></li>'}
   $('s-list').addEventListener('click',ev=>{const o=ev.target.dataset.open,d=ev.target.dataset.del;const s=load();
-    if(o){const it=s.items.find(x=>x.id===o);if(!it)return;it.kind==='check'?openCheck(it):it.kind==='palette'?openPal(it):openNote(it)}
+    if(o){const it=s.items.find(x=>x.id===o);if(!it)return;it.kind==='check'?openCheck(it):it.kind==='palette'?openPal(it):it.kind==='list'?openList(it):openNote(it)}
     if(d&&confirm('이 기록을 지울까요?')){s.items=s.items.filter(x=>x.id!==d);store(s);listSaved()}});
   $('s-export').onclick=()=>{const b=new Blob([JSON.stringify(load(),null,2)],{type:'application/json'});const a=document.createElement('a');
     a.href=URL.createObjectURL(b);a.download=`행복한공간_기록_${today()}.json`;a.click();URL.revokeObjectURL(a.href)};

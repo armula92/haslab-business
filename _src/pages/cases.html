@@ -1,0 +1,74 @@
+<!-- {"title": "공간디자인 실증 사례 60선", "nav": "research", "desc": "넛지, 바이오필릭, 주의 회복, 행동 유도성, 인체공학, 스트레스 감소와 감각, 길찾기의 여섯 갈래로 모은 국내외 공간디자인 연구와 프로젝트 60건."} -->
+<header class="page-head photo">
+  <div class="bg" style="background-image:url(images/fieldtrip.jpg)"></div>
+  <div class="wrap">
+    <p class="eyebrow">60 Cases of Evidence-Based Space Design</p>
+    <h1 class="h-sec">실증 사례 60선</h1>
+    <p class="lead" id="lead">국내외 연구와 프로젝트 60건을 이론별로 찾아봅니다.</p>
+  </div>
+</header>
+
+<section id="list" style="padding-top:72px">
+  <div class="wrap">
+    <div class="tabs rv" role="tablist" aria-label="이론 갈래" id="gTabs" style="margin-bottom:28px"></div>
+    <p class="lead rv" id="gIntro" style="margin-bottom:40px;max-width:820px"></p>
+    <div class="filters rv">
+      <div class="field"><label for="f-area">영역</label><select id="f-area"><option value="">모든 영역</option></select></div>
+      <div class="field"><label for="f-kind">자료 종류</label><select id="f-kind"><option value="">모두</option></select></div>
+      <div class="field"><label for="f-country">나라</label><select id="f-country"><option value="">모든 나라</option></select></div>
+      <div class="field" style="flex:1;min-width:220px"><label for="f-q">찾기</label><input id="f-q" type="search" placeholder="예: 계단, 병원, 식물"></div>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="r-grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="how" class="alt">
+  <div class="wrap">
+    <p class="eyebrow rv">How to Read</p>
+    <h2 class="h-sec rv" style="margin-bottom:48px">사례를 읽는 법</h2>
+    <div class="cols3">
+      <div class="col rv"><h3>무엇을 했고, 무엇을 배우나</h3><p>사례마다 이론, 나라, 영역을 먼저 적고, 무엇을 했는지와 결과를 한두 문장으로, 시사점을 한 줄로 정리했습니다.</p></div>
+      <div class="col rv"><h3>자료의 종류를 함께 보기</h3><p>연구 논문, 실제 프로젝트, 캠페인, 기관의 보고가 섞여 있습니다. 같은 숫자라도 어떤 자료에서 나왔는지에 따라 무게가 다릅니다.</p></div>
+      <div class="col rv"><h3>숫자는 그 조건 안의 결과</h3><p>수치는 그 사례의 표본과 환경, 측정 지표 안에서 나온 값입니다. <a class="link" href="evidence.html#principles">근거를 인용하는 원칙</a></p></div>
+    </div>
+    <p class="statement accent rv" id="note" style="margin-top:96px;max-width:900px"></p>
+  </div>
+</section>
+
+<dialog class="panel" id="cDlg" aria-labelledby="cTitle"><div id="cBody"></div></dialog>
+<script>
+(async()=>{
+  const e=HAS_esc, d=await HAS_json('data/cases.json'), F=id=>document.getElementById(id);
+  const C=d.groups.flatMap((g,gi)=>g.cases.map(c=>({...c,g:gi})));
+  C.forEach((c,i)=>c.no=i+1);
+  F('lead').textContent=d.lead; F('note').textContent=d.note;
+  const st={g:-1};
+  F('gTabs').innerHTML=[{name:'전체',i:-1},...d.groups.map((g,i)=>({name:g.name,i}))].map(g=>`<button class="tab" role="tab" data-g="${g.i}" aria-selected="${g.i===st.g}">${e(g.name)}</button>`).join('');
+  const opts=(id,k)=>{F(id).innerHTML+=[...new Set(C.map(c=>c[k]))].sort((a,b)=>a.localeCompare(b,'ko')).map(v=>`<option>${e(v)}</option>`).join('')};
+  opts('f-area','area');opts('f-kind','kind');opts('f-country','country');
+  function draw(){
+    const a=F('f-area').value,k=F('f-kind').value,co=F('f-country').value,q=F('f-q').value.trim();
+    const g=d.groups[st.g];
+    F('gIntro').textContent=g?g.intro:'공간디자인의 이론적 기반이 된 연구와 프로젝트를 여섯 갈래로 모았습니다. 갈래를 고르면 그 이론의 소개가 보입니다.';
+    const rs=C.filter(c=>(st.g<0||c.g===st.g)&&(!a||c.area===a)&&(!k||c.kind===k)&&(!co||c.country===co)&&(!q||[c.title,c.text,c.point,c.country,c.area].join(' ').includes(q)));
+    F('count').textContent=`사례 ${rs.length}건`;
+    F('grid').innerHTML=rs.map(c=>`<button class="r-item rv" data-no="${c.no}"><span class="meta">${e(d.groups[c.g].name)} · ${e(c.country)} · ${e(c.area)} · ${e(c.kind)}</span><h3>${e(c.title)}</h3><p>${e(c.text)}</p></button>`).join('')||'<p class="note">조건에 맞는 사례가 없습니다.</p>';
+    HAS_reveal(F('grid'));
+  }
+  F('gTabs').addEventListener('click',ev=>{const b=ev.target.closest('.tab');if(!b)return;st.g=+b.dataset.g;F('gTabs').querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t===b));draw()});
+  ['f-area','f-kind','f-country'].forEach(id=>F(id).addEventListener('change',draw));F('f-q').addEventListener('input',draw);
+  F('grid').addEventListener('click',ev=>{const b=ev.target.closest('.r-item');if(b)open(+b.dataset.no)});
+  function open(no){
+    const c=C[no-1],g=d.groups[c.g];
+    F('cBody').innerHTML=`<div class="d-head"><p class="k">${e(g.name)} · ${e(g.en)}</p><h3 id="cTitle">${e(c.title)}</h3><button class="d-close" aria-label="닫기">×</button></div>
+      <div class="d-body"><dl class="dl" style="margin:0 0 8px"><dt>나라</dt><dd>${e(c.country)}</dd><dt>영역</dt><dd>${e(c.area)}</dd><dt>자료 종류</dt><dd>${e(c.kind)}</dd></dl>
+      <h4>무엇을 했나</h4><p>${e(c.text)}</p><h4>배울 점</h4><p>${e(c.point)}</p><p class="ref">출처: ${e(c.ref)}</p></div>`;
+    F('cDlg').showModal(); history.replaceState(null,'',`#c${no}`);
+  }
+  F('cDlg').addEventListener('close',()=>history.replaceState(null,'',location.pathname+location.search));
+  draw();
+  const fromHash=()=>{const h=location.hash.match(/^#c(\d+)$/);if(h&&C[+h[1]-1]&&F('cTitle')?.textContent!==C[+h[1]-1].title)open(+h[1])};
+  addEventListener('hashchange',fromHash);fromHash();
+})();
+</script>

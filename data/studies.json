@@ -1,0 +1,206 @@
+{
+ "lead": "이 책의 이론은 연구에 기대고 있습니다. 그러나 연구의 수치는 그 연구의 표본과 환경, 측정 지표 안에서 나온 값입니다. 이 장은 공간과 인지, 정서, 안전을 다룬 실증 문헌 열두 편을 원문과 대조해, 확인된 결과와 읽을 때 주의할 점, 현장에 쓰는 방법을 나누어 정리합니다.",
+ "groups": [
+  {
+   "name": "자연과 주의, 정서",
+   "items": [
+    {
+     "title": "자연 산책과 작업기억",
+     "source": "Berman, Jonides & Kaplan (2008), Psychological Science",
+     "result": "대학생 38명이 수목원과 도심을 일주일 간격으로 50~55분씩 걸었습니다. 거꾸로 숫자 외우기 점수는 자연 산책 뒤 7.90점에서 9.40점으로, 도심 산책 뒤 7.90점에서 8.40점으로 바뀌었습니다. 자연 조건의 전후 변화율은 약 19%입니다.",
+     "caution": "'도심 그룹보다 기억력이 20% 높아졌다'는 뜻이 아닙니다. 특정 작업기억, 주의 과제의 결과이며 기억력 전반이 오래 좋아진다는 뜻도 아닙니다.",
+     "apply": "공원과 수목, 보행 동선을 일상의 인지 회복을 돕는 환경으로 검토합니다. 산책 시간과 효과를 일률적인 수치로 약속하지 않습니다."
+    },
+    {
+     "title": "자연 산책과 반추",
+     "source": "Bratman et al. (2015), PNAS",
+     "result": "건강한 성인 38명을 자연과 도시에 무작위로 나누어 90분간 걷게 했습니다. 자연을 걸은 사람들에게서 스스로 보고한 반추가 줄고, 슬하전전두피질의 활동 지표가 낮아졌습니다.",
+     "caution": "반추의 집단과 시간의 상호작용은 p=.07로 통상 기준에 조금 못 미칩니다. 우울증의 치료나 예방을 입증한 연구가 아닙니다.",
+     "apply": "도시 안의 가까운 자연 보행로가 정신적 안녕을 도울 수 있다고 설명하되, 치료 효과를 약속하는 문구는 쓰지 않습니다."
+    },
+    {
+     "title": "실내 식물과 사무 환경",
+     "source": "Nieuwenhuis, Knight, Postmes & Haslam (2014), Journal of Experimental Psychology: Applied",
+     "result": "네덜란드와 영국의 사무실에서 식물이 있는 환경과 장식을 최소화한 환경을 비교한 현장실험 세 차례입니다. 환경 만족도, 집중에 대한 평가, 생산성 지표를 살폈고, 논문은 약 15%의 생산성 개선으로 요약했습니다.",
+     "caution": "세 실험의 측정과 결과가 같지 않습니다. 두 번째 실험의 객관적 업무 처리 시간에서는 의미 있는 차이가 없었습니다. '식물을 놓으면 모든 사무실의 생산성이 15% 오른다'고 일반화하지 않습니다.",
+     "apply": "식물을 들인 뒤 이용자의 평가와 실제 업무 지표를 함께 측정합니다."
+    },
+    {
+     "title": "실내 식물과 주의",
+     "source": "Raanaas et al. (2011), Journal of Environmental Psychology",
+     "result": "대학생 34명을 식물 4개가 있는 사무 환경과 식물이 없는 환경에 무작위로 나누었습니다. 읽기폭 검사에서 식물 조건만 첫 측정과 두 번째 측정 사이에 수행이 나아졌습니다.",
+     "caution": "소규모 실험입니다. 읽기폭 검사의 수행을 업무 전반의 효율로 바꾸어 말하지 않고, '4개'를 모든 공간의 적정 수량으로 여기지 않습니다.",
+     "apply": "주의가 필요한 실내 활동을 돕는 환경 요소로 식물 배치를 검토합니다."
+    },
+    {
+     "title": "40초의 녹색 지붕",
+     "source": "Lee, Williams, Sargent, Williams & Johnson (2015), Journal of Environmental Psychology",
+     "result": "대학생 150명이 과제 사이 40초 동안 녹화된 지붕 또는 콘크리트 지붕의 이미지를 보았습니다. 녹화 지붕을 본 쪽이 누락 오류가 적고 반응이 더 고르게 유지되었습니다.",
+     "caution": "실제 창밖이 아니라 컴퓨터 실험입니다. 40초는 연구가 택한 노출 시간이지 최소 유효 시간이 아닙니다.",
+     "apply": "짧은 휴식에 자연 경관을 접할 기회를 만듭니다. 실물, 창밖 조망, 사진, 영상의 효과가 같다고 가정하지 않습니다."
+    },
+    {
+     "title": "식물 벽면과 단기 불안",
+     "source": "Youn, Kang & Lee (2025), International Journal of Environmental Research and Public Health",
+     "result": "국내 병원 간호사 21명이 흰 벽의 공간과 식물로 벽면을 구성한 공간에 각각 10분씩, 순서를 무작위로 머물렀습니다. 상태불안(STAI) 평균은 44.95점과 37.14점으로 의미 있는 차이를 보였습니다(p<.01).",
+     "caution": "같은 사람이 두 조건을 모두 경험한 소규모 단기 실험입니다. 장기적인 불안 감소를 보여 주지 않으며, 흰 벽과 식물 벽면의 대비가 매우 크다는 점도 고려해야 합니다.",
+     "apply": "의료진 휴게 공간처럼 짧은 회복이 필요한 곳에 식물 환경을 검토합니다."
+    },
+    {
+     "title": "바이오필릭 교실",
+     "source": "Dong, Chaumthong & Suryanti (2026), Frontiers in Education",
+     "result": "중국 남부의 한 대학에서 학생 91명이 자연 채광, 식물, 목재, 환기가 다른 두 교실을 한 학기 동안 썼습니다. 바이오필릭 요소가 풍부한 교실에서 학습 몰입과 만족도의 점수가 높고 오르는 추세였습니다.",
+     "caution": "무작위 배정이 아니며 처음부터 두 집단의 점수가 달랐습니다. 원문 표 3과 표 5의 만족도 값이 서로 맞지 않습니다.",
+     "apply": "강한 인과 근거보다 교육 공간의 현장 평가를 위한 가설로 씁니다."
+    },
+    {
+     "title": "조망, 은신과 회복",
+     "source": "Gatersleben & Andrews (2013), Health & Place",
+     "result": "조망이 높고 숨을 곳이 적은 자연환경은 회복적이었지만, 조망이 낮고 숨을 곳이 많은 환경에서는 회복 효과가 없거나 스트레스와 주의 피로가 늘 수 있었습니다.",
+     "caution": "여기서 '은신(refuge)'은 내가 쉴 피신처만이 아니라 다른 사람이 숨어 있을 수 있는 장소, 곧 위험의 지각과도 이어집니다. 4장의 은신처와 전망을 '어디서든 아늑하게 가리면 좋다'로 읽지 않도록 함께 보아야 합니다.",
+     "apply": "자연 요소의 양과 함께 시야, 경로의 파악, 가려진 공간, 이용자의 안전감을 함께 살핍니다."
+    }
+   ]
+  },
+  {
+   "name": "안전과 공동체",
+   "items": [
+    {
+     "title": "임시 조명과 야간 범죄",
+     "source": "Chalfin, Hansen, Lerner & Parker (2022), Journal of Quantitative Criminology",
+     "result": "뉴욕 공공임대주택 80개 단지를 40곳과 40곳으로 나누어 임시 조명탑을 무작위로 설치했습니다. 작업 논문과 연구기관 설명은 야간 옥외 지표 범죄가 최소 36% 줄었다고 추정합니다.",
+     "caution": "36%는 전체 범죄의 감소가 아닙니다. 개입은 임시 조명탑의 추가 설치이지 LED 가로등 교체가 아니며, 적정 조도나 한국에서의 같은 효과를 입증한 연구도 아닙니다.",
+     "apply": "범죄, 보행, 이용 상황을 분석해 조명 개선을 검토하고, 개선 전후를 평가합니다."
+    },
+    {
+     "title": "유휴지 녹화와 주민 정신건강",
+     "source": "South, Hohl, Kondo, MacDonald & Branas (2018), JAMA Network Open",
+     "result": "필라델피아의 유휴지 110개 군집을 녹화, 쓰레기 정비, 무개입으로 나눈 군집 무작위시험입니다. 주민 342명을 분석했습니다. 녹화는 쓰레기 제거, 지면 정비, 잔디와 나무 식재, 낮은 목재 울타리, 매달의 유지관리를 포함했습니다.",
+     "caution": "아래 표의 수치는 서로 다른 지표와 집단의 값입니다. 울타리 하나의 효과나 임상적 우울증 진단율의 감소로 바꾸어 말하지 않습니다.",
+     "apply": "조성물 하나보다 정비와 녹화, 지속 관리의 체계를 함께 계획합니다."
+    },
+    {
+     "title": "사회적 신뢰와 지속적인 관리",
+     "source": "Buildings (2026), 16(20), 4102",
+     "result": "중국 창춘의 도시재생 지역 주민 설문 710부를 구조방정식으로 분석했습니다. 사회적 신뢰는 영역성 강화에 대한 평가(β=.383), 유지관리에 대한 평가(β=.355)와 이어졌습니다.",
+     "caution": "한 시점의 자기보고 연구라 인과를 확정하지 않습니다. 화살표를 거꾸로 읽어 '영역성이 신뢰를 높였다'고 말하지 않습니다.",
+     "apply": "범죄예방 환경설계(CPTED)를 물리적 요소만이 아니라 주민 관계와 운영, 관리까지 함께 검토하는 근거로 씁니다."
+    },
+    {
+     "title": "고령자의 길찾기",
+     "source": "Davis, Calkins, Sikorskii & Brush (2025), The Gerontologist",
+     "result": "장기요양 커뮤니티 15곳을 통제, 시각 단서와 표지, 시각 단서와 표지에 간격 회상 훈련을 더한 조건으로 무작위로 나누어 1년 동안 살폈습니다. 단서를 준 두 조건은 길찾기 오류가 적었고, 훈련을 더한 조건이 가장 적었습니다.",
+     "caution": "속도는 일부 단순한 경로에서만 나아졌습니다. 간격 회상 훈련은 시간 간격을 두고 되풀이해 떠올리는 훈련입니다.",
+     "apply": "읽기 쉬운 표지와 구별되는 시각 단서를 함께 쓰고, 필요하면 회상 훈련을 더합니다. 문자 표지를 없애라는 뜻이 아닙니다."
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "caption": "[표 15-1] 유휴지 녹화의 결과. 무개입 조건과 비교한 상대적 변화 (South et al., 2018)",
+   "rows": [
+    [
+     "결과 지표와 대상",
+     "상대적 변화",
+     "통계적 판단"
+    ],
+    [
+     "전체 분석 대상의 우울감",
+     "−41.5%",
+     "유의, p=.03"
+    ],
+    [
+     "전체 분석 대상의 무가치감",
+     "−50.9%",
+     "유의, p=.04"
+    ],
+    [
+     "빈곤선 아래 지역 주민의 우울감",
+     "−68.7%",
+     "유의, p=.007"
+    ],
+    [
+     "전체 자기보고 정신건강 문제",
+     "−62.8%",
+     "비유의, p=.051"
+    ]
+   ]
+  },
+  {
+   "caption": "[표 15-2] 연구와 자료의 종류에 맞는 표현",
+   "rows": [
+    [
+     "연구와 자료의 종류",
+     "알맞은 표현",
+     "피할 표현"
+    ],
+    [
+     "무작위시험",
+     "해당 조건에서 결과의 차이가 관찰되었다",
+     "모든 지역에서 같은 효과가 보장된다"
+    ],
+    [
+     "횡단면 설문, 구조방정식",
+     "변수 사이의 연관성이 나타났다",
+     "경로계수로 인과관계가 입증되었다"
+    ],
+    [
+     "비무작위 준실험",
+     "환경 사이의 차이와 변화 추세가 보고되었다",
+     "환경의 독립 효과가 확정되었다"
+    ],
+    [
+     "정책과 프로젝트 소개",
+     "이런 목표와 구성, 운영을 제시한다",
+     "사회문제가 해결되었음이 증명되었다"
+    ],
+    [
+     "법과 인증 기준",
+     "해당 관할, 대상, 시점의 요건이다",
+     "모든 시설에 같은 의무가 적용된다"
+    ]
+   ]
+  }
+ ],
+ "principles": [
+  {
+   "title": "숫자와 적용 범위를 함께 적는다",
+   "text": "'20%, 15%, 36%, 41.5%' 같은 수치에는 연구 대상, 비교 기준, 측정 지표, 기간을 함께 적습니다. 상대적 변화율을 퍼센트포인트로 바꾸거나, 특정 과제의 수행을 능력 전반으로 넓히지 않습니다."
+  },
+  {
+   "title": "연구 설계에 맞는 말을 쓴다",
+   "text": ""
+  },
+  {
+   "title": "단독 효과와 복합 개입을 나눈다",
+   "text": "녹화, 정비, 울타리, 관리처럼 여러 요소가 함께 적용된 연구에서 한 요소만 떼어 효과를 붙이지 않습니다. 설계의 의도와 이용자의 평가, 운영의 결과와 건강, 범죄 지표도 각각 나누어 말합니다."
+  },
+  {
+   "title": "맥락과 유지관리는 현장 평가로 확인한다",
+   "text": "기후, 문화, 연령, 장애, 활동 목적과 관리 여건에 따라 결과는 달라질 수 있습니다. 넓은 문화권을 둘로 가르는 일반화를 하지 않고, 실무의 우려를 검증되지 않은 수치로 바꾸지 않습니다."
+  },
+  {
+   "title": "실물 자연과 이미지, 영상, 가상현실을 나눈다",
+   "text": "매체마다 자극과 측정 조건이 다르므로 한 범주의 결과를 다른 범주로 옮기지 않습니다."
+  },
+  {
+   "title": "법과 인증의 정확한 지위를 적는다",
+   "text": "법의 제정과 시행, 경과 조치, 기술 표준의 발표와 법적 참조, 인증의 점수 항목을 구분하고, 적용 관할과 시설 유형, 기준의 판, 확인한 날짜를 함께 남깁니다."
+  }
+ ],
+ "refs": [
+  "Berman, M. G., Jonides, J., & Kaplan, S. (2008). The cognitive benefits of interacting with nature. Psychological Science, 19(12), 1207-1212.",
+  "Bratman, G. N. et al. (2015). Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS, 112(28), 8567-8572. doi:10.1073/pnas.1510459112",
+  "Nieuwenhuis, M., Knight, C., Postmes, T., & Haslam, S. A. (2014). The relative benefits of green versus lean office space: Three field experiments. Journal of Experimental Psychology: Applied, 20(3), 199-214. doi:10.1037/xap0000024",
+  "Raanaas, R. K. et al. (2011). Benefits of indoor plants on attention capacity in an office setting. Journal of Environmental Psychology, 31(1), 99-105. doi:10.1016/j.jenvp.2010.11.005",
+  "Lee, K. E. et al. (2015). 40-second green roof views sustain attention. Journal of Environmental Psychology, 42, 182-189. doi:10.1016/j.jenvp.2015.04.003",
+  "Youn, C., Kang, M., & Lee, J. (2025). Biophilic Design and Restorative Effects. International Journal of Environmental Research and Public Health, 22(10), 1571. doi:10.3390/ijerph22101571",
+  "Dong, J., Chaumthong, P., & Suryanti, S. (2026). Restorative biophilic classroom design. Frontiers in Education, 11, 1812283. doi:10.3389/feduc.2026.1812283",
+  "Gatersleben, B., & Andrews, M. (2013). When walking in nature is not restorative: The role of prospect and refuge. Health & Place, 20, 91-101.",
+  "Chalfin, A., Hansen, B., Lerner, J., & Parker, L. (2022). Reducing crime through environmental design: Evidence from a randomized experiment of street lighting in New York City. Journal of Quantitative Criminology, 38, 127-157. doi:10.1007/s10940-020-09490-6",
+  "South, E. C. et al. (2018). Effect of Greening Vacant Land on Mental Health of Community-Dwelling Adults: A Cluster Randomized Trial. JAMA Network Open, 1(3), e180298.",
+  "Investigating CPTED and Sustainable Management in Urban Regeneration: Residents' Perceived Quality of the Living Environment in Changchun, China. (2026). Buildings, 16(20), 4102. doi:10.3390/buildings16204102",
+  "Davis, R., Calkins, M., Sikorskii, A., & Brush, J. (2025). A cluster randomized controlled trial of visual cues, signage, and spaced retrieval for wayfinding within long-term care communities. The Gerontologist, 65(4), gnaf052. doi:10.1093/geront/gnaf052"
+ ]
+}
