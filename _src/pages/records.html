@@ -1,0 +1,41 @@
+<!-- {"title": "실증·기록", "nav": "records", "desc": "행복한 공간 만들기의 현장 실증과 연구 기록. 파일럿, 연구, 콘텐츠, 현장 활동의 진행 상황을 계속 더합니다.", "scripts": ["assets/records.js"]} -->
+<header class="page-head photo">
+  <div class="bg" style="background-image:url(images/janeswalk.jpg);background-position:center 35%"></div>
+  <div class="wrap shadow">
+    <p class="eyebrow">Field Records</p>
+    <h1 class="h-sec">실증·기록</h1>
+    <p class="lead">현장 실증과 연구가 어디까지 왔는지, 지금 무엇을 하고 있는지 기록합니다.</p>
+  </div>
+</header>
+
+<section id="feed" style="padding-top:72px">
+  <div class="wrap">
+    <div class="tabs rv" role="tablist" aria-label="기록 종류" id="catTabs" style="margin-bottom:24px"></div>
+    <ul class="feed" id="feedList" aria-live="polite"></ul>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow rv">How We Record</p>
+      <h2 class="h-sec rv">기록하는 원칙</h2>
+    </div>
+    <div class="col rv">
+      <ul style="font-size:17px">
+        <li>실제로 일어난 일과 확정된 계획만 적습니다. 가상 사례는 기록하지 않습니다.</li>
+        <li>파일럿 결과는 확인한 공간 경험과 실행 결과로 설명하고, 비교집단 없는 변화를 디자인의 효과로 단정하지 않습니다.</li>
+        <li>공개하는 현장 사례는 기관과 이용자의 동의를 받아 비식별 자료로 만듭니다.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<script>
+(async()=>{
+  const cats=['전체','실증','연구','콘텐츠','현장','소식'];
+  const tabs=document.getElementById('catTabs'), list=document.getElementById('feedList');
+  tabs.innerHTML=cats.map((c,i)=>`<button class="tab" role="tab" data-c="${c}" aria-selected="${i===0}">${c}</button>`).join('');
+  tabs.addEventListener('click',ev=>{const b=ev.target.closest('.tab');if(!b)return;tabs.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t===b));HAS_feed(list,{cat:b.dataset.c})});
+  HAS_feed(list);
+})();
+</script>

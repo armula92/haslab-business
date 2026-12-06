@@ -1,0 +1,101 @@
+<!-- {"title": "툴킷", "nav": "toolkit", "desc": "컨설팅과 현장에서 함께 쓰는 행복한 공간 만들기 툴킷: 공간 경험 점검 24문항, 디자인 팔레트, 현장 기록지와 작은 실험 계획서.", "scripts": ["assets/toolkit.js"]} -->
+<header class="page-head photo">
+  <div class="bg" style="background-image:url(images/labmeeting.jpg)"></div>
+  <div class="wrap shadow">
+    <p class="eyebrow">Field Toolkit</p>
+    <h1 class="h-sec">툴킷</h1>
+    <p class="lead">함께 펴 놓고 쓰는 도구. 사람의 불편을 듣고, 근거를 찾아, 작은 변화로 시험합니다.</p>
+  </div>
+</header>
+<nav class="subnav" aria-label="쪽 안 메뉴"><div class="wrap">
+  <a href="#check">공간 경험 점검</a><a href="#palette">디자인 팔레트</a><a href="#notes">현장 기록지</a><a href="#saved">저장한 기록</a>
+</div></nav>
+
+<section id="check" class="tool">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow rv">Field Check</p><h2 class="h-sec rv">공간의 경험을 묻다</h2>
+      <p class="lead rv">6개 영역 24문항으로 공간을 함께 살핍니다. 점수로 합산하지 않고, 영역마다 우선 개선할 곳을 찾습니다. 답하기 어려운 질문은 비워 두세요.</p></div>
+    </div>
+    <div class="form-grid rv" style="margin-bottom:56px">
+      <div class="field"><label for="c-space">공간</label><input id="c-space" placeholder="예: ○○센터 1층 대기실"></div>
+      <div class="field"><label for="c-date">날짜</label><input id="c-date" type="date"></div>
+      <div class="field"><label for="c-who">응답자 집단</label><input id="c-who" placeholder="예: 운영자, 고령 이용자, 동행 가족"></div>
+    </div>
+    <form id="checkForm"></form>
+    <div class="btns no-print" style="margin-top:48px">
+      <button class="btn btn-accent" id="c-run" type="button">결과 보기 ›</button>
+      <button class="btn btn-line" id="c-reset" type="button">처음부터</button>
+    </div>
+    <div id="c-result" hidden style="margin-top:96px">
+      <p class="eyebrow">Result</p>
+      <h3 class="h-sec" style="font-size:clamp(26px,3.2vw,40px)">영역별 점검 결과</h3>
+      <div class="result" style="margin-top:32px">
+        <div>
+          <ul class="bars" id="c-bars"></ul>
+          <p class="note" style="margin-top:14px"><span style="display:inline-block;width:10px;height:10px;background:var(--accent);margin-right:6px"></span>우선개선 <span style="display:inline-block;width:10px;height:10px;background:var(--accent-light);margin:0 6px 0 14px"></span>살펴보기 <span style="display:inline-block;width:10px;height:10px;background:var(--paper-2);margin:0 6px 0 14px"></span>괜찮음 · 해당없음과 빈 문항은 빼고 셉니다.</p>
+        </div>
+        <div><h4 class="h-sub" style="font-size:21px;margin-bottom:12px">먼저 살펴볼 영역과 레시피</h4><ul class="recs" id="c-recs"></ul></div>
+      </div>
+      <div class="btns no-print" style="margin-top:40px">
+        <button class="btn btn-accent" id="c-save" type="button">이 기기에 저장</button>
+        <button class="btn btn-line" type="button" onclick="print()">인쇄·PDF</button>
+        <a class="btn btn-line" href="#palette">팔레트 만들기 ›</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="palette" class="tool alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow rv">Design Palette</p><h2 class="h-sec rv">디자인 팔레트</h2>
+      <p class="lead rv">팔레트는 색상표가 아니라 배치, 감각, 정보, 관계, 운영의 선택지를 조합하는 방법입니다. 레시피를 묶어 대안 두세 가지를 만들고 나란히 비교하세요.</p></div>
+    </div>
+    <div class="cols4 rv" style="margin-bottom:72px" id="p-materials"></div>
+    <div class="tabs no-print" role="tablist" aria-label="대안" id="p-tabs" style="margin-bottom:28px"></div>
+    <div class="pick no-print" id="p-pick"></div>
+    <h3 class="h-sub" style="margin:72px 0 20px">대안 비교</h3>
+    <div style="overflow-x:auto"><table class="tbl" id="p-table"></table></div>
+    <div class="form-grid" style="margin-top:40px">
+      <div class="field"><label for="p-first">먼저 바꿀 것</label><textarea id="p-first"></textarea></div>
+      <div class="field"><label for="p-why">선택한 이유</label><textarea id="p-why"></textarea></div>
+      <div class="field"><label for="p-burden">함께 생길 부담</label><textarea id="p-burden"></textarea></div>
+    </div>
+    <div class="btns no-print" style="margin-top:36px">
+      <button class="btn btn-accent" id="p-save" type="button">팔레트 저장</button>
+      <button class="btn btn-line" type="button" onclick="print()">인쇄·PDF</button>
+      <button class="btn btn-line" id="p-clear" type="button">비우기</button>
+    </div>
+  </div>
+</section>
+
+<section id="notes" class="tool">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow rv">Field Notes</p><h2 class="h-sec rv">현장 기록지</h2>
+      <p class="lead rv">관찰한 사실과 이용자의 말을 나누어 적습니다. 이름이나 민감한 개인 정보 대신 공간에서 일어난 상황을 기록하세요.</p></div>
+    </div>
+    <div class="tabs no-print" role="tablist" aria-label="기록지 종류" id="n-tabs" style="margin-bottom:36px"></div>
+    <form id="n-form" class="form-grid"></form>
+    <div class="btns no-print" style="margin-top:36px">
+      <button class="btn btn-accent" id="n-save" type="button">기록 저장</button>
+      <button class="btn btn-line" type="button" onclick="print()">인쇄·PDF</button>
+      <button class="btn btn-line" id="n-new" type="button">새 기록</button>
+    </div>
+  </div>
+</section>
+
+<section id="saved" class="tool alt no-print">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow rv">Saved</p><h2 class="h-sec rv">저장한 기록</h2>
+      <p class="lead rv">기록은 지금 쓰는 브라우저에만 저장됩니다. 다른 기기나 동료와 나누려면 파일로 내보내 주세요.</p></div>
+      <div class="btns">
+        <button class="btn btn-line" id="s-export" type="button">파일로 내보내기</button>
+        <label class="btn btn-line" style="cursor:pointer">파일 불러오기<input id="s-import" type="file" accept="application/json" hidden></label>
+      </div>
+    </div>
+    <ul class="saved" id="s-list"></ul>
+  </div>
+</section>
