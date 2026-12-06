@@ -1,6 +1,9 @@
 # 행복한 공간 만들기 연구·사업 사이트
 
-H.A.S. Design Lab의 「행복한 공간 만들기」 통합 연구·사업 사이트. 정적 사이트(HTML, CSS, JS)라 GitHub Pages 같은 정적 호스팅에 그대로 올린다.
+H.A.S. Design Lab의 「행복한 공간 만들기」 통합 연구·사업 사이트. 정적 사이트(HTML, CSS, JS)이고 GitHub Pages로 공개한다.
+
+- 공개 주소: https://www.armula.com/haslab-business/
+- 저장소: https://github.com/armula92/haslab-business (main 브랜치를 올리면 1분 안팎에 반영)
 
 ## 쪽 구성
 
