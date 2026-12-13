@@ -33,7 +33,7 @@ NAV = [
     ("library", "책·강의", "book.html", [("책 『디자인으로 행복한 공간 만들기』", "book.html"), ("15주 강의", "learn.html#lecture"),
                                       ("컨설팅 앱 샘플", "learn.html#app"), ("내려받기", "learn.html#downloads")]),
     ("press", "보도자료", "press.html", [("보도 개요", "press.html#release"), ("언론 보도", "press.html#news"),
-                                    ("공공디자인센터 기사", "press.html#hipd")]),
+                                    ("연구실 활동 기사", "press.html#articles")]),
     ("records", "실증·기록", "records.html", [("전체 기록", "records.html#feed"), ("파일럿 기관 모집", "business.html#pilot-call")]),
 ]
 
