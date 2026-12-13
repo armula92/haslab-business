@@ -427,6 +427,7 @@ footer{background:#050506;color:var(--ink-3);box-shadow:0 -1px 0 var(--line-2);p
 .bookhead .by{margin-top:24px;font-weight:700;color:var(--ink-3)}
 .cover-face{background:var(--accent-tint);display:grid;place-items:center;padding:56px 24px}
 .cover{width:min(300px,64vw);aspect-ratio:148/210;background:var(--accent-deep);color:#fff;padding:30px 26px;display:flex;flex-direction:column;box-shadow:0 30px 60px rgba(0,0,0,.6),0 6px 14px rgba(0,0,0,.4)}
+.cover-img{width:min(320px,64vw);height:auto;box-shadow:0 30px 60px rgba(0,0,0,.6),0 6px 14px rgba(0,0,0,.4)}
 .cover .c-k{font-size:13px;font-weight:600;color:var(--accent-light)}
 .cover .c-t{font-size:34px;font-weight:800;line-height:1.12;letter-spacing:-.04em;margin-top:18px}
 .cover .c-a{margin-top:auto;font-size:13px;color:rgba(255,255,255,.75);line-height:1.5}
