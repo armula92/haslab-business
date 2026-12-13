@@ -2,6 +2,16 @@
   "note": "실증·연구 기록. 새 기록은 맨 앞에 더한다(python3 tools/add_record.py). date는 YYYY-MM-DD, YYYY-MM, YYYY 중 하나. status: 완료, 진행, 계획, 모집. 실제로 일어난 일과 확정된 계획만 적는다.",
   "records": [
     {
+      "date": "2026-12-09",
+      "cat": "소식",
+      "status": "완료",
+      "title": "한국도로공사 우수 고객디자인단 사장 표창",
+      "body": "제9기 고객디자인단으로 참여한 H.A.S. Lab 학생들이 우수 고객디자인단 시상식에서 한국도로공사 사장 표창을 받았습니다. ‘아엠파인’ 팀은 전주수목원 길찾기 개선안 「함께 걷는 수목원 나들목(木)」을 제안했습니다.",
+      "img": "images/fieldtrip.jpg",
+      "link": "press.html",
+      "linkText": "보도자료 보기"
+    },
+    {
       "date": "2026-12-13",
       "cat": "소식",
       "status": "완료",

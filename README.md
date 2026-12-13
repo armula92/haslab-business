@@ -14,6 +14,7 @@
 | `lab.html` | 랩 소개: 철학, 연구 체계 네 축, 약속, 교수 소개(학력, 경력, 활동), 활동 사진, 연락처 |
 | `publications.html` | 연구업적: 학술논문, 저서·학술발표, 국제 초대작품전 |
 | `projects.html` | 주요 프로젝트: 리빙랩, 시민 참여, 정책·진흥계획, 관련 기사 |
+| `press.html` | 보도자료: 보도 개요(2026-12-10 배포, 한국도로공사 사장 표창), 언론 보도 4건, 홍익대 공공디자인센터 기사. 새 기사는 이 쪽 `#news` 목록과 홈의 보도 구역(`_src/pages/index.html`)에 한 줄씩 더함 |
 | `lab-plan.html` | 2026 공공디자인 실험실 세부계획(액티브 웨이크업). PDF `assets/docs/` |
 | `lecture/week01~15.html` | 15주 강의 슬라이드(옛 www.haslab.kr에서 옮김, 슬라이드 디자인은 예전 그대로) |
 | `happy-space.html`, `lecture.html` | 옛 주소를 새 쪽(`recipes.html`, `learn.html#lecture`)으로 넘기는 쪽 |
