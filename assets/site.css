@@ -423,6 +423,7 @@ footer{background:#050506;color:var(--ink-3);box-shadow:0 -1px 0 var(--line-2);p
 .bookhead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:540px;background:var(--paper)}
 .bookhead>.wrap{max-width:none;margin:0;align-self:center;padding:72px 56px 72px max(24px,calc((100vw - var(--maxw))/2 + 24px))}
 .bookhead .h-sec{font-size:clamp(38px,4.8vw,68px)}
+.bookhead .sub-t{font-size:clamp(18px,1.8vw,22px);font-weight:600;color:var(--ink-2);margin-top:14px;letter-spacing:-.02em}
 .bookhead .lead{margin-top:20px}
 .bookhead .by{margin-top:24px;font-weight:700;color:var(--ink-3)}
 .cover-face{background:var(--accent-tint);display:grid;place-items:center;padding:56px 24px}

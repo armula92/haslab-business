@@ -30,7 +30,7 @@ NAV = [
     ("toolkit", "툴킷·레시피", "toolkit.html", [("공간 경험 점검", "toolkit.html#check"), ("디자인 팔레트", "toolkit.html#palette"),
                                             ("작게 시험하기", "toolkit.html#measure"), ("현장 기록지", "toolkit.html#notes"),
                                             ("공간디자인 체크리스트", "toolkit.html#checklist"), ("레시피 30선", "recipes.html")]),
-    ("library", "책·강의", "book.html", [("책 『디자인으로 행복할 수 있을까?』", "book.html"), ("15주 강의", "learn.html#lecture"),
+    ("library", "책·강의", "book.html", [("책 『디자인으로 행복한 공간 만들기』", "book.html"), ("15주 강의", "learn.html#lecture"),
                                       ("컨설팅 앱 샘플", "learn.html#app"), ("내려받기", "learn.html#downloads")]),
     ("records", "실증·기록", "records.html", [("전체 기록", "records.html#feed"), ("파일럿 기관 모집", "business.html#pilot-call")]),
 ]

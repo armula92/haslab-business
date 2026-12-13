@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""책 『디자인으로 행복할 수 있을까?』 원고에서 사이트 데이터를 만든다.
+"""책 『디자인으로 행복한 공간 만들기』 원고에서 사이트 데이터를 만든다.
 
 원본: ~/Documents/armula/happy-space-book (manuscript/*.md, sources/cases60_final.py)
 결과: data/book.json(부와 장의 요지), data/studies.json(연구 12편, 인용 원칙),
@@ -102,7 +102,7 @@ def book():
         elif b[0] == "p" and cur is not None:
             cur["text"] = b[1]
     intro = [b[1] for b in use if b[0] == "p"]
-    return dict(title="디자인으로 행복할 수 있을까?", intro=intro[:2], before=intro[-1], doors=doors,
+    return dict(title="디자인으로 행복한 공간 만들기", intro=intro[:2], before=intro[-1], doors=doors,
                 parts=[dict(no=n, title=t, en=e) for n, t, e in PARTS], chapters=chapters)
 
 
