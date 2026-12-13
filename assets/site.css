@@ -80,24 +80,21 @@ body{top:0!important}
 .mobile-menu{display:none}
 
 /* ---------- 첫 화면 ---------- */
-.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;color:#fff;padding:calc(var(--hh) + 40px) 0 64px;overflow:hidden;background:var(--paper)}
-/* 첫 화면 바탕: 책 표지(1번 시안)의 모듈러 녹색 격자를 화면 전체로 펼침. 글과 책이 놓인 칸은 비움(표지에서 글자가 칸을 차지하는 방식) */
-.hero-grid{position:absolute;inset:0;width:100%;height:100%}
-.hero-grid rect{opacity:0;transition:opacity 1.2s cubic-bezier(.2,.7,.2,1),fill 1.4s ease}
-.hero-grid.on rect{opacity:var(--o,1)}
-.hero-in{position:relative;z-index:2;width:100%;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:center}
-.hero-txt{justify-self:start}
-.hero-kicker{font-size:17px;font-weight:600;color:var(--ink-2);max-width:560px}
-.hero h1{font-size:clamp(44px,7.4vw,108px);line-height:1;font-weight:800;letter-spacing:-.045em;margin:18px 0 22px;color:#fff}
-.hero p.sub{font-size:clamp(17px,1.7vw,21px);max-width:560px;font-weight:500;color:var(--ink)}
-.hero .btns{margin-top:40px}
-.hero-book{justify-self:center;display:flex;flex-direction:column;align-items:center;gap:22px;color:var(--ink)}
-.hero-book img{width:auto;height:min(64vh,600px);max-width:100%;object-fit:contain;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55));transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.hero-book:hover img{transform:translateY(-6px)}
-.hero-book-cap{font-size:15px;color:var(--ink-2);text-align:center}
-.hero-book-cap b{display:block;font-size:17px;color:var(--ink);margin-bottom:2px}
-.hero-book-cap i{font-style:normal;color:var(--accent)}
-.hero-book:hover .hero-book-cap b{color:var(--accent)}
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;color:#fff;padding:calc(var(--hh) + 36px) 0 64px;overflow:hidden;background:var(--accent-deep)}
+.hero-bg{position:absolute;inset:0;background:url(../images/hero-book.jpg) 75% 60%/cover no-repeat;transform:scale(1.04);animation:heroZoom 18s ease-out forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero .wrap{position:relative;z-index:2;width:100%}
+/* 사진 위 글: 어두운 막 없이 겹 번짐 그림자(가는 진한 테두리 + 넓고 옅은 번짐) */
+.hero .shadow{text-shadow:0 0 2px rgba(0,20,0,.55),0 1px 3px rgba(0,20,0,.45),0 4px 28px rgba(0,20,0,.55),0 0 60px rgba(0,20,0,.35)}
+.hero-kicker{font-size:17px;font-weight:600;color:#fff;max-width:560px}
+.hero h1{font-size:clamp(44px,8.2vw,118px);line-height:1;font-weight:800;letter-spacing:-.045em;margin:18px 0 22px}
+.hero p.sub{font-size:clamp(17px,1.7vw,21px);max-width:560px;font-weight:500}
+.hero-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-top:40px}
+.hero-cap{font-size:13px;max-width:320px;text-align:right}
+.hero-cap a:hover{color:var(--accent-light)}
+/* 세로로 긴 화면: 책이 잘리지 않게 세로 장면(tools/make_hero_book.py) */
+@media (max-aspect-ratio:1/1){.hero-bg{background-image:url(../images/hero-book-m.jpg);background-position:center top}}
+@media (max-aspect-ratio:1/1) and (min-aspect-ratio:3/5){.hero-bg{background-position:center -90px}}
 
 /* ---------- 흐르는 주제어 띠 ---------- */
 .ticker{background:var(--white);color:var(--ink);overflow:hidden;white-space:nowrap;padding:18px 0;font-weight:700;font-size:clamp(18px,2.2vw,26px);letter-spacing:-.01em}
@@ -390,11 +387,7 @@ footer{background:#050506;color:var(--ink-3);box-shadow:0 -1px 0 var(--line-2);p
   .stats,.flow4{grid-template-columns:1fr 1fr;gap:36px 20px}
   .plates{grid-template-columns:1fr;gap:40px}
   .plates img{padding:12px}
-  .hero-in{grid-template-columns:1fr;gap:36px}
-  .hero-book{order:-1;justify-self:start;flex-direction:row;align-items:flex-end;gap:18px}
-  .hero-book img{height:auto;width:min(40vw,190px)}
-  .hero-book-cap{text-align:left}
-  .hero{align-items:flex-end}
+  .hero-cap{text-align:left}
   .q{grid-template-columns:1fr;gap:10px}
   .bars li{grid-template-columns:110px 1fr 44px}
   .form-grid{grid-template-columns:1fr}
