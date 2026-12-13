@@ -14,7 +14,7 @@
   function put(item){const s=load();const i=s.items.findIndex(x=>x.id===item.id);if(i>=0)s.items[i]=item;else s.items.unshift(item);store(s);listSaved();flash('저장했습니다')}
   const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
   function flash(msg){let t=$('toast');if(!t){t=document.createElement('p');t.id='toast';t.setAttribute('role','status');
-    t.style.cssText='position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 22px;font-weight:600;z-index:60;transition:opacity .3s';document.body.appendChild(t)}
+    t.style.cssText='position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:12px 22px;font-weight:600;z-index:60;transition:opacity .3s';document.body.appendChild(t)}
     t.textContent=msg;t.style.opacity=1;clearTimeout(t._h);t._h=setTimeout(()=>t.style.opacity=0,1800)}
 
   /* ---------- 1. 공간 경험 점검 ---------- */

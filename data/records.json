@@ -2,6 +2,16 @@
   "note": "실증·연구 기록. 새 기록은 맨 앞에 더한다(python3 tools/add_record.py). date는 YYYY-MM-DD, YYYY-MM, YYYY 중 하나. status: 완료, 진행, 계획, 모집. 실제로 일어난 일과 확정된 계획만 적는다.",
   "records": [
     {
+      "date": "2026-12-13",
+      "cat": "소식",
+      "status": "완료",
+      "title": "H.A.S. Design Lab 홈페이지와 행복한 공간 만들기 사이트를 하나로",
+      "body": "연구실 소개, 교수 약력, 연구업적, 주요 프로젝트, 2026 공공디자인 실험실 계획, 15주 강의 슬라이드를 이 사이트로 옮겼습니다. 화면은 한국어, 영어, 중국어로 바꿔 볼 수 있습니다.",
+      "img": "images/labmeeting.jpg",
+      "link": "lab.html",
+      "linkText": "랩 소개 보기"
+    },
+    {
       "date": "2026-12-06",
       "cat": "콘텐츠",
       "status": "완료",

@@ -1,15 +1,22 @@
-# 행복한 공간 만들기 연구·사업 사이트
+# H.A.S. Design Lab 홈페이지
 
-H.A.S. Design Lab의 「행복한 공간 만들기」 통합 연구·사업 사이트. 정적 사이트(HTML, CSS, JS)이고 GitHub Pages로 공개한다.
+호서대학교 실내디자인학과 권영재 교수 연구실 H.A.S. Design Lab의 홈페이지. 「행복한 공간 만들기」 연구·사업 사이트를 바탕으로 기존 연구실 홈페이지(www.haslab.kr, 저장소 `yjkweon9923/haslab`)의 랩 소개, 교수 약력, 연구업적, 주요 프로젝트, 2026 공공디자인 실험실, 15주 강의 슬라이드, 언어 전환을 합쳤다(2026-12-13). 정적 사이트(HTML, CSS, JS)이고 GitHub Pages로 공개한다.
 
-- 공개 주소: https://www.armula.com/haslab-business/
+- 통합본은 `haslab-main` 브랜치. www.haslab.kr로 옮기기 전까지 `main`은 예전 「행복한 공간 만들기」 사이트(https://www.armula.com/haslab-business/)로 남는다.
 - 저장소: https://github.com/armula92/haslab-business (main 브랜치를 올리면 1분 안팎에 반영)
+- 색: armula.com처럼 검정(#0A0A0B)과 흑연색 단계 바탕, 녹색 한 계열(#74C468, 로고색 #013D00)을 강조 포인트로. 사진은 원래 색 그대로.
 
 ## 쪽 구성
 
 | 쪽 | 내용 |
 |---|---|
-| `index.html` | 첫 화면, 바로가기, 숫자 띠, 사업 흐름(연구 → 원형 → 컨설팅 → 실증), 최근 기록 |
+| `index.html` | 첫 화면(연구실 대표), 바로가기, 랩의 철학, 숫자 띠, 사업 흐름(연구 → 원형 → 컨설팅 → 실증), 교수 소개, 최근 기록 |
+| `lab.html` | 랩 소개: 철학, 연구 체계 네 축, 약속, 교수 소개(학력, 경력, 활동), 활동 사진, 연락처 |
+| `publications.html` | 연구업적: 학술논문, 저서·학술발표, 국제 초대작품전 |
+| `projects.html` | 주요 프로젝트: 리빙랩, 시민 참여, 정책·진흥계획, 관련 기사 |
+| `lab-plan.html` | 2026 공공디자인 실험실 세부계획(액티브 웨이크업). PDF `assets/docs/` |
+| `lecture/week01~15.html` | 15주 강의 슬라이드(옛 www.haslab.kr에서 옮김, 슬라이드 디자인은 예전 그대로) |
+| `happy-space.html`, `lecture.html` | 옛 주소를 새 쪽(`recipes.html`, `learn.html#lecture`)으로 넘기는 쪽 |
 | `about.html` | 정의, 행복의 네 조건, 사업 구조(컨설팅, 앱, 책자), 지키는 원칙, H.A.S. Lab |
 | `research.html` | 콘텐츠 연구(레시피 6묶음, 환경심리 원리), 공간 원형 연구(R1~R6), 대상 공간, 근거 검토 |
 | `evidence.html` | 연구 12편(확인된 결과, 읽을 때 주의, 현장에 쓰려면), 인용 원칙, 정책과 프로젝트 11건, 설계 제안 5가지, 행동유도성과 넛지 연구 요지 |
