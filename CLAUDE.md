@@ -3,6 +3,7 @@
 Drive 자료: `내 드라이브/[랩]/HAS Lab. business/` (경로로만 읽고 쓰며 작업 폴더로 열지 않는다. 터미널에서 `drive`로 Finder 열기, 대응표 `armula-ai-os/docs/projects.md`)
 
 ## 프로젝트
+- **2026-12-14 보관:** 이 저장소의 통합본(`haslab-main`)을 `~/Documents/armula/haslab`(`yjkweon9923/haslab`, www.haslab.kr)으로 옮겼다. 사이트 수정은 그 저장소에서 한다. 여기 `main`은 예전 www.armula.com/haslab-business/ 사이트다.
 - H.A.S. Design Lab의 홈페이지. 처음에는 비즈니스 사이트(「행복한 공간 만들기」 창업, 컨설팅 소개)였고, 2026-12-13 사용자 지시로 이것을 기준으로 기존 연구실 홈페이지(`~/Documents/armula/haslab`, www.haslab.kr)의 좋은 내용(랩 소개, 교수 약력, 연구업적, 프로젝트, 실험실 계획, 강의 슬라이드, 언어 전환)을 합쳐 연구실 대표 홈페이지로 만든다. 통합본은 `haslab-main` 브랜치.
 - www.haslab.kr 저장소는 이미 연구실 쪽 계정 `yjkweon9923/haslab`으로 이전되어 있다(armula92는 push 권한만). 이 저장소도 그 계정으로 넘기거나 그 저장소에 통합본을 올려 www.haslab.kr로 공개할 예정이다(사용자 확인 후).
 
